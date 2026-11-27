@@ -1,0 +1,429 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>GRAVORA Assembly Manual • lion.stl</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;600;700&family=Inter:wght@300;400;500;600&display=swap');
+  
+  :root {
+    --warm-ivory: #F7F3EB;
+    --walnut-brown: #754416;
+    --charcoal: #29241F;
+    --muted-brass: #B58A4A;
+  }
+  
+  body {
+    background-color: var(--warm-ivory);
+    color: var(--charcoal);
+    font-family: 'Inter', -apple-system, sans-serif;
+    margin: 0;
+    padding: 40px;
+    line-height: 1.6;
+  }
+  
+  .container {
+    max-width: 850px;
+    margin: 0 auto;
+    background: #FFFFFF;
+    padding: 48px;
+    border-radius: 6px;
+    box-shadow: 0 4px 20px rgba(41, 36, 31, 0.08);
+    border: 1px solid rgba(181, 138, 74, 0.2);
+  }
+  
+  header {
+    border-bottom: 2px solid var(--muted-brass);
+    padding-bottom: 24px;
+    margin-bottom: 32px;
+  }
+  
+  .brand {
+    font-family: 'Cormorant Garamond', Georgia, serif;
+    font-size: 28px;
+    letter-spacing: 2px;
+    color: var(--walnut-brown);
+    font-weight: 700;
+    text-transform: uppercase;
+  }
+  
+  .subhead {
+    font-size: 13px;
+    color: #8C827A;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    margin-top: 4px;
+  }
+  
+  .specs-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 16px;
+    background: #FAF8F5;
+    padding: 20px;
+    border-radius: 4px;
+    border-left: 4px solid var(--walnut-brown);
+    margin-bottom: 36px;
+  }
+  
+  .spec-item {
+    font-size: 12px;
+    color: #6E6861;
+  }
+  
+  .spec-value {
+    font-size: 16px;
+    font-weight: 600;
+    color: var(--charcoal);
+    margin-top: 4px;
+  }
+  
+  h2 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 22px;
+    color: var(--walnut-brown);
+    border-bottom: 1px solid #EBE5DC;
+    padding-bottom: 8px;
+    margin-top: 36px;
+  }
+  
+  .step-card {
+    background: #FAF8F5;
+    border: 1px solid #EAE3D9;
+    border-radius: 6px;
+    padding: 20px;
+    margin-bottom: 20px;
+  }
+  
+  .step-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 8px;
+  }
+  
+  .step-badge {
+    background: var(--walnut-brown);
+    color: #FFFFFF;
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 1px;
+    padding: 4px 10px;
+    border-radius: 3px;
+    text-transform: uppercase;
+  }
+  
+  .step-title {
+    font-size: 15px;
+    font-weight: 600;
+    color: var(--charcoal);
+  }
+  
+  .pieces-tags {
+    margin-top: 12px;
+  }
+  
+  .piece-pill {
+    display: inline-block;
+    background: #EDE6DC;
+    color: var(--walnut-brown);
+    font-size: 11px;
+    font-weight: 600;
+    padding: 2px 8px;
+    border-radius: 3px;
+    margin-right: 6px;
+  }
+  
+  .footer {
+    margin-top: 48px;
+    text-align: center;
+    font-size: 11px;
+    color: #9C948B;
+    border-top: 1px solid #EBE5DC;
+    padding-top: 20px;
+  }
+  
+  @media print {
+    body { padding: 0; background: none; }
+    .container { box-shadow: none; border: none; padding: 20px; }
+  }
+</style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="brand">GRAVORA</div>
+      <div class="subhead">Laser-Cut Assembly Kit Guide • lion.stl</div>
+    </header>
+
+    <div class="specs-grid">
+      <div class="spec-item">Model Height<div class="spec-value">100.0 mm</div></div>
+      <div class="spec-item">Model Footprint<div class="spec-value">74.6 × 144.3 mm</div></div>
+      <div class="spec-item">Total Pieces<div class="spec-value">21 pieces</div></div>
+      <div class="spec-item">Material Profile<div class="spec-value">3 mm Plywood</div></div>
+    </div>
+
+    <h2>Step-by-Step Assembly Instructions</h2>
+
+    <div class="step-card">
+      <div class="step-header">
+        <span class="step-title">Primary Backbone Assembly</span>
+        <span class="step-badge">Step 01</span>
+      </div>
+      <p>Slide cross-rib A10 into central spine piece B05. Ensure half-lap slots seat completely until the top edges align flush.</p>
+      <div class="pieces-tags">Required Pieces: <span class="piece-pill">B05</span><span class="piece-pill">A10</span></div>
+    </div>
+
+    <div class="step-card">
+      <div class="step-header">
+        <span class="step-title">Insert Rib Set 1 (B01, B02, B03)</span>
+        <span class="step-badge">Step 02</span>
+      </div>
+      <p>Align and press pieces B01, B02, B03 into the mating slots on the assembly. Apply gentle, even pressure along the slot axis to avoid wood splintering.</p>
+      <div class="pieces-tags">Required Pieces: <span class="piece-pill">B01</span><span class="piece-pill">B02</span><span class="piece-pill">B03</span></div>
+    </div>
+
+    <div class="step-card">
+      <div class="step-header">
+        <span class="step-title">Insert Rib Set 2 (B04, B06, B07)</span>
+        <span class="step-badge">Step 03</span>
+      </div>
+      <p>Align and press pieces B04, B06, B07 into the mating slots on the assembly. Apply gentle, even pressure along the slot axis to avoid wood splintering.</p>
+      <div class="pieces-tags">Required Pieces: <span class="piece-pill">B04</span><span class="piece-pill">B06</span><span class="piece-pill">B07</span></div>
+    </div>
+
+    <div class="step-card">
+      <div class="step-header">
+        <span class="step-title">Insert Rib Set 3 (A01, A02, A03)</span>
+        <span class="step-badge">Step 04</span>
+      </div>
+      <p>Align and press pieces A01, A02, A03 into the mating slots on the assembly. Apply gentle, even pressure along the slot axis to avoid wood splintering.</p>
+      <div class="pieces-tags">Required Pieces: <span class="piece-pill">A01</span><span class="piece-pill">A02</span><span class="piece-pill">A03</span></div>
+    </div>
+
+    <div class="step-card">
+      <div class="step-header">
+        <span class="step-title">Insert Rib Set 4 (A04, A05, A06)</span>
+        <span class="step-badge">Step 05</span>
+      </div>
+      <p>Align and press pieces A04, A05, A06 into the mating slots on the assembly. Apply gentle, even pressure along the slot axis to avoid wood splintering.</p>
+      <div class="pieces-tags">Required Pieces: <span class="piece-pill">A04</span><span class="piece-pill">A05</span><span class="piece-pill">A06</span></div>
+    </div>
+
+    <div class="step-card">
+      <div class="step-header">
+        <span class="step-title">Insert Rib Set 5 (A07, A08, A09)</span>
+        <span class="step-badge">Step 06</span>
+      </div>
+      <p>Align and press pieces A07, A08, A09 into the mating slots on the assembly. Apply gentle, even pressure along the slot axis to avoid wood splintering.</p>
+      <div class="pieces-tags">Required Pieces: <span class="piece-pill">A07</span><span class="piece-pill">A08</span><span class="piece-pill">A09</span></div>
+    </div>
+
+    <div class="step-card">
+      <div class="step-header">
+        <span class="step-title">Insert Rib Set 6 (A11, A12, A13)</span>
+        <span class="step-badge">Step 07</span>
+      </div>
+      <p>Align and press pieces A11, A12, A13 into the mating slots on the assembly. Apply gentle, even pressure along the slot axis to avoid wood splintering.</p>
+      <div class="pieces-tags">Required Pieces: <span class="piece-pill">A11</span><span class="piece-pill">A12</span><span class="piece-pill">A13</span></div>
+    </div>
+
+    <div class="step-card">
+      <div class="step-header">
+        <span class="step-title">Insert Rib Set 7 (A14)</span>
+        <span class="step-badge">Step 08</span>
+      </div>
+      <p>Align and press pieces A14 into the mating slots on the assembly. Apply gentle, even pressure along the slot axis to avoid wood splintering.</p>
+      <div class="pieces-tags">Required Pieces: <span class="piece-pill">A14</span></div>
+    </div>
+
+    <h2>Piece Reference List</h2>
+    <table style="width: 100%; border-collapse: collapse; font-size: 13px; margin-top: 16px;">
+      <thead>
+        <tr style="background: #F4EFEA; text-align: left;">
+          <th style="padding: 8px; border: 1px solid #E0D9D0;">Piece ID</th>
+          <th style="padding: 8px; border: 1px solid #E0D9D0;">Axis</th>
+          <th style="padding: 8px; border: 1px solid #E0D9D0;">Dimensions (W × H)</th>
+          <th style="padding: 8px; border: 1px solid #E0D9D0;">Interlocking Slots</th>
+          <th style="padding: 8px; border: 1px solid #E0D9D0;">Sheet #</th>
+        </tr>
+      </thead>
+      <tbody>
+
+        <tr>
+          <td style="padding: 8px; border: 1px solid #E0D9D0; font-weight: 600; color: var(--walnut-brown);">B01</td>
+          <td style="padding: 8px; border: 1px solid #E0D9D0;">Y</td>
+          <td style="padding: 8px; border: 1px solid #E0D9D0;">7.06 × 8.65 mm</td>
+          <td style="padding: 8px; border: 1px solid #E0D9D0;">0 slots</td>
+          <td style="padding: 8px; border: 1px solid #E0D9D0;">Sheet 02</td>
+        </tr>
+
+        <tr>
+          <td style="padding: 8px; border: 1px solid #E0D9D0; font-weight: 600; color: var(--walnut-brown);">B02</td>
+          <td style="padding: 8px; border: 1px solid #E0D9D0;">Y</td>
+          <td style="padding: 8px; border: 1px solid #E0D9D0;">50.85 × 67.8 mm</td>
+          <td style="padding: 8px; border: 1px solid #E0D9D0;">10 slots</td>
+          <td style="padding: 8px; border: 1px solid #E0D9D0;">Sheet 11</td>
+        </tr>
+
+        <tr>
+          <td style="padding: 8px; border: 1px solid #E0D9D0; font-weight: 600; color: var(--walnut-brown);">B03</td>
+          <td style="padding: 8px; border: 1px solid #E0D9D0;">Y</td>
+          <td style="padding: 8px; border: 1px solid #E0D9D0;">50.85 × 50.85 mm</td>
+          <td style="padding: 8px; border: 1px solid #E0D9D0;">10 slots</td>
+          <td style="padding: 8px; border: 1px solid #E0D9D0;">Sheet 11</td>
+        </tr>
+
+        <tr>
+          <td style="padding: 8px; border: 1px solid #E0D9D0; font-weight: 600; color: var(--walnut-brown);">B04</td>
+          <td style="padding: 8px; border: 1px solid #E0D9D0;">Y</td>
+          <td style="padding: 8px; border: 1px solid #E0D9D0;">56.66 × 73.3 mm</td>
+          <td style="padding: 8px; border: 1px solid #E0D9D0;">12 slots</td>
+          <td style="padding: 8px; border: 1px solid #E0D9D0;">Sheet 01</td>
+        </tr>
+
+        <tr>
+          <td style="padding: 8px; border: 1px solid #E0D9D0; font-weight: 600; color: var(--walnut-brown);">B05</td>
+          <td style="padding: 8px; border: 1px solid #E0D9D0;">Y</td>
+          <td style="padding: 8px; border: 1px solid #E0D9D0;">74.43 × 99.94 mm</td>
+          <td style="padding: 8px; border: 1px solid #E0D9D0;">14 slots</td>
+          <td style="padding: 8px; border: 1px solid #E0D9D0;">Sheet 11</td>
+        </tr>
+
+        <tr>
+          <td style="padding: 8px; border: 1px solid #E0D9D0; font-weight: 600; color: var(--walnut-brown);">B06</td>
+          <td style="padding: 8px; border: 1px solid #E0D9D0;">Y</td>
+          <td style="padding: 8px; border: 1px solid #E0D9D0;">55.27 × 60.35 mm</td>
+          <td style="padding: 8px; border: 1px solid #E0D9D0;">12 slots</td>
+          <td style="padding: 8px; border: 1px solid #E0D9D0;">Sheet 01</td>
+        </tr>
+
+        <tr>
+          <td style="padding: 8px; border: 1px solid #E0D9D0; font-weight: 600; color: var(--walnut-brown);">B07</td>
+          <td style="padding: 8px; border: 1px solid #E0D9D0;">Y</td>
+          <td style="padding: 8px; border: 1px solid #E0D9D0;">7.87 × 7.87 mm</td>
+          <td style="padding: 8px; border: 1px solid #E0D9D0;">2 slots</td>
+          <td style="padding: 8px; border: 1px solid #E0D9D0;">Sheet 02</td>
+        </tr>
+
+        <tr>
+          <td style="padding: 8px; border: 1px solid #E0D9D0; font-weight: 600; color: var(--walnut-brown);">A01</td>
+          <td style="padding: 8px; border: 1px solid #E0D9D0;">X</td>
+          <td style="padding: 8px; border: 1px solid #E0D9D0;">31.63 × 38.59 mm</td>
+          <td style="padding: 8px; border: 1px solid #E0D9D0;">1 slots</td>
+          <td style="padding: 8px; border: 1px solid #E0D9D0;">Sheet 02</td>
+        </tr>
+
+        <tr>
+          <td style="padding: 8px; border: 1px solid #E0D9D0; font-weight: 600; color: var(--walnut-brown);">A02</td>
+          <td style="padding: 8px; border: 1px solid #E0D9D0;">X</td>
+          <td style="padding: 8px; border: 1px solid #E0D9D0;">44.16 × 53.05 mm</td>
+          <td style="padding: 8px; border: 1px solid #E0D9D0;">3 slots</td>
+          <td style="padding: 8px; border: 1px solid #E0D9D0;">Sheet 02</td>
+        </tr>
+
+        <tr>
+          <td style="padding: 8px; border: 1px solid #E0D9D0; font-weight: 600; color: var(--walnut-brown);">A03</td>
+          <td style="padding: 8px; border: 1px solid #E0D9D0;">X</td>
+          <td style="padding: 8px; border: 1px solid #E0D9D0;">92.86 × 91.07 mm</td>
+          <td style="padding: 8px; border: 1px solid #E0D9D0;">5 slots</td>
+          <td style="padding: 8px; border: 1px solid #E0D9D0;">Sheet 09</td>
+        </tr>
+
+        <tr>
+          <td style="padding: 8px; border: 1px solid #E0D9D0; font-weight: 600; color: var(--walnut-brown);">A04</td>
+          <td style="padding: 8px; border: 1px solid #E0D9D0;">X</td>
+          <td style="padding: 8px; border: 1px solid #E0D9D0;">96.05 × 94.79 mm</td>
+          <td style="padding: 8px; border: 1px solid #E0D9D0;">5 slots</td>
+          <td style="padding: 8px; border: 1px solid #E0D9D0;">Sheet 07</td>
+        </tr>
+
+        <tr>
+          <td style="padding: 8px; border: 1px solid #E0D9D0; font-weight: 600; color: var(--walnut-brown);">A05</td>
+          <td style="padding: 8px; border: 1px solid #E0D9D0;">X</td>
+          <td style="padding: 8px; border: 1px solid #E0D9D0;">98.06 × 96.88 mm</td>
+          <td style="padding: 8px; border: 1px solid #E0D9D0;">5 slots</td>
+          <td style="padding: 8px; border: 1px solid #E0D9D0;">Sheet 03</td>
+        </tr>
+
+        <tr>
+          <td style="padding: 8px; border: 1px solid #E0D9D0; font-weight: 600; color: var(--walnut-brown);">A06</td>
+          <td style="padding: 8px; border: 1px solid #E0D9D0;">X</td>
+          <td style="padding: 8px; border: 1px solid #E0D9D0;">103.45 × 98.47 mm</td>
+          <td style="padding: 8px; border: 1px solid #E0D9D0;">5 slots</td>
+          <td style="padding: 8px; border: 1px solid #E0D9D0;">Sheet 05</td>
+        </tr>
+
+        <tr>
+          <td style="padding: 8px; border: 1px solid #E0D9D0; font-weight: 600; color: var(--walnut-brown);">A07</td>
+          <td style="padding: 8px; border: 1px solid #E0D9D0;">X</td>
+          <td style="padding: 8px; border: 1px solid #E0D9D0;">138.76 × 81.87 mm</td>
+          <td style="padding: 8px; border: 1px solid #E0D9D0;">6 slots</td>
+          <td style="padding: 8px; border: 1px solid #E0D9D0;">Sheet 01</td>
+        </tr>
+
+        <tr>
+          <td style="padding: 8px; border: 1px solid #E0D9D0; font-weight: 600; color: var(--walnut-brown);">A08</td>
+          <td style="padding: 8px; border: 1px solid #E0D9D0;">X</td>
+          <td style="padding: 8px; border: 1px solid #E0D9D0;">138.76 × 81.87 mm</td>
+          <td style="padding: 8px; border: 1px solid #E0D9D0;">6 slots</td>
+          <td style="padding: 8px; border: 1px solid #E0D9D0;">Sheet 02</td>
+        </tr>
+
+        <tr>
+          <td style="padding: 8px; border: 1px solid #E0D9D0; font-weight: 600; color: var(--walnut-brown);">A09</td>
+          <td style="padding: 8px; border: 1px solid #E0D9D0;">X</td>
+          <td style="padding: 8px; border: 1px solid #E0D9D0;">103.45 × 98.47 mm</td>
+          <td style="padding: 8px; border: 1px solid #E0D9D0;">5 slots</td>
+          <td style="padding: 8px; border: 1px solid #E0D9D0;">Sheet 06</td>
+        </tr>
+
+        <tr>
+          <td style="padding: 8px; border: 1px solid #E0D9D0; font-weight: 600; color: var(--walnut-brown);">A10</td>
+          <td style="padding: 8px; border: 1px solid #E0D9D0;">X</td>
+          <td style="padding: 8px; border: 1px solid #E0D9D0;">98.06 × 96.88 mm</td>
+          <td style="padding: 8px; border: 1px solid #E0D9D0;">5 slots</td>
+          <td style="padding: 8px; border: 1px solid #E0D9D0;">Sheet 04</td>
+        </tr>
+
+        <tr>
+          <td style="padding: 8px; border: 1px solid #E0D9D0; font-weight: 600; color: var(--walnut-brown);">A11</td>
+          <td style="padding: 8px; border: 1px solid #E0D9D0;">X</td>
+          <td style="padding: 8px; border: 1px solid #E0D9D0;">96.05 × 94.79 mm</td>
+          <td style="padding: 8px; border: 1px solid #E0D9D0;">5 slots</td>
+          <td style="padding: 8px; border: 1px solid #E0D9D0;">Sheet 08</td>
+        </tr>
+
+        <tr>
+          <td style="padding: 8px; border: 1px solid #E0D9D0; font-weight: 600; color: var(--walnut-brown);">A12</td>
+          <td style="padding: 8px; border: 1px solid #E0D9D0;">X</td>
+          <td style="padding: 8px; border: 1px solid #E0D9D0;">92.86 × 91.07 mm</td>
+          <td style="padding: 8px; border: 1px solid #E0D9D0;">5 slots</td>
+          <td style="padding: 8px; border: 1px solid #E0D9D0;">Sheet 10</td>
+        </tr>
+
+        <tr>
+          <td style="padding: 8px; border: 1px solid #E0D9D0; font-weight: 600; color: var(--walnut-brown);">A13</td>
+          <td style="padding: 8px; border: 1px solid #E0D9D0;">X</td>
+          <td style="padding: 8px; border: 1px solid #E0D9D0;">44.16 × 53.05 mm</td>
+          <td style="padding: 8px; border: 1px solid #E0D9D0;">3 slots</td>
+          <td style="padding: 8px; border: 1px solid #E0D9D0;">Sheet 02</td>
+        </tr>
+
+        <tr>
+          <td style="padding: 8px; border: 1px solid #E0D9D0; font-weight: 600; color: var(--walnut-brown);">A14</td>
+          <td style="padding: 8px; border: 1px solid #E0D9D0;">X</td>
+          <td style="padding: 8px; border: 1px solid #E0D9D0;">31.63 × 38.59 mm</td>
+          <td style="padding: 8px; border: 1px solid #E0D9D0;">1 slots</td>
+          <td style="padding: 8px; border: 1px solid #E0D9D0;">Sheet 03</td>
+        </tr>
+
+      </tbody>
+    </table>
+
+    <div class="footer">
+      Manufactured with GRAVORA Model Generator • Designed for 150 × 150 mm Laser Cutter Systems
+    </div>
+  </div>
+</body>
+</html>

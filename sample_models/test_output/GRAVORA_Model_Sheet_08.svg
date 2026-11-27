@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="150.0mm" height="150.0mm"
+     viewBox="0 0 150.0 150.0">
+  <defs>
+    <style>
+      .sheet-bg { fill: #FFFFFF; }
+      .laser-cut { stroke: #FF0000; stroke-width: 0.15; fill: #F7F3EB; stroke-linecap: round; stroke-linejoin: round; }
+      .laser-label { font-family: "Inter", -apple-system, sans-serif; font-size: 3.2px; fill: #0000FF; text-anchor: middle; dominant-baseline: middle; font-weight: bold; }
+      .sheet-border { stroke: #888888; stroke-width: 0.2; stroke-dasharray: 2, 2; fill: none; }
+      .watermark { font-family: "Cormorant Garamond", Georgia, serif; font-size: 3.5px; fill: #754416; font-weight: bold; }
+    </style>
+  </defs>
+  <!-- Sheet White Background and Bed Perimeter -->
+  <rect class="sheet-bg" x="0" y="0" width="150.0" height="150.0" fill="#FFFFFF" />
+  <rect class="sheet-border" x="0.5" y="0.5" width="149.0" height="149.0" fill="none" stroke="#888888" stroke-width="0.2" stroke-dasharray="2, 2" />
+  <text class="watermark" x="4" y="8" fill="#754416" font-size="3.5">GRAVORA • Sheet 08</text>
+  <g id="LASER_CUT" fill="#F7F3EB" stroke="#FF0000" stroke-width="0.15" stroke-linecap="round" stroke-linejoin="round">
+    <path id="A11" d="M 3.162 62.068 L 3.162 45.373 L 6.482 45.373 L 6.482 62.068 L 6.649 62.568 L 24.635 62.568 L 24.802 62.068 L 24.802 45.373 L 28.122 45.373 L 28.122 62.068 L 28.289 62.568 L 37.027 62.568 L 39.742 62.568 L 39.766 62.828 L 39.857 63.826 L 40.303 68.711 L 40.903 72.329 L 41.538 74.483 L 44.329 80.904 L 46.441 84.159 L 46.441 57.447 L 49.761 57.447 L 49.761 86.217 L 50.261 87.717 L 48.816 87.717 L 50.400 89.619 L 55.142 93.272 L 58.385 95.502 L 59.533 95.957 L 67.934 97.726 L 68.080 97.287 L 68.080 50.394 L 71.400 50.394 L 71.400 97.287 L 71.500 97.586 L 77.991 96.219 L 79.236 95.957 L 80.385 95.502 L 83.627 93.272 L 88.369 89.619 L 90.250 87.361 L 90.731 86.620 L 89.220 86.620 L 89.720 85.120 L 89.720 62.322 L 93.040 62.322 L 93.040 83.061 L 94.440 80.904 L 97.231 74.483 L 97.866 72.329 L 98.466 68.711 L 99.050 62.322 L 98.466 55.933 L 97.866 52.315 L 97.231 50.161 L 94.440 43.740 L 90.250 37.283 L 88.369 35.026 L 83.627 31.372 L 80.385 29.142 L 79.236 28.688 L 77.152 28.248 L 74.387 27.666 L 71.261 27.007 L 71.261 8.692 L 71.261 8.263 L 71.261 3.000 L 64.320 3.000 L 63.735 3.000 L 63.150 3.000 L 56.209 3.000 L 56.209 24.974 L 56.209 28.177 L 46.595 28.177 L 45.173 28.177 L 39.596 28.177 L 37.944 28.177 L 20.535 28.177 L 20.535 19.477 L 20.535 3.000 L 14.885 3.000 L 12.887 3.000 L 10.890 3.000 L 5.240 3.000 L 5.240 18.454 L 5.240 28.177 L 5.130 28.177 L 3.000 28.177 L 3.000 35.250 L 3.000 35.651 L 3.000 45.373 L 3.000 55.095 L 3.000 55.344 L 3.000 55.496 L 3.000 62.554 L 3.162 62.068 Z" fill="#F7F3EB" stroke="#FF0000" stroke-width="0.15" />
+  </g>
+  <g id="LASER_LABELS" fill="#0000FF">
+    <text class="laser-label" x="52.98" y="49.5" fill="#0000FF" font-size="3.2" text-anchor="middle" dominant-baseline="middle">A11</text>
+  </g>
+</svg>
